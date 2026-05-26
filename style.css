@@ -1,0 +1,294 @@
+#mainhead {
+  color: #9b5de5;
+  font-size: xxx-large;
+  font-family: Tahoma, sans-serif;
+  margin-left: 580px;
+  margin-top: 30px;
+}
+
+html {
+  /* max-width: 100%; */
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+#body {
+  background-color: #121212;
+
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#logoimg {
+  width: 100px;
+  margin-left: 950px;
+  margin-top: -110px;
+}
+
+#addsongdiv {
+  border: 2px solid #2a2a2a;
+  width: 660px;
+  height: 600px;
+  margin: auto;
+  margin-left: 460px;
+  background-color: #252424;
+  max-height: 600px;
+  overflow-y: auto;
+  border-radius: 15px;
+}
+
+#innerh3as {
+  margin-left: 200px;
+
+  font-size: 30px;
+
+  font-family: cursive;
+  margin-top: 20px;
+  height: 50px;
+  width: 170px;
+  padding-left: 10px;
+
+  border-radius: 30px;
+  background-color: #807f7f;
+  color: #f5f5f5;
+  border: 2px solid #9b5de5;
+}
+
+#addbtnimg {
+  width: 90px;
+  height: 90px;
+  margin-left: 200px;
+  margin-top: -100px;
+  border-radius: 30px;
+}
+#addbtnimg:hover {
+  /* border: 1px solid white; */
+  background-color: rgba(128, 128, 128, 0.352);
+  transition: border-radius 0.7s;
+  border-radius: 100px;
+}
+
+.lines {
+  margin-top: 10px;
+  color: black;
+  border: 0.5px solid black;
+}
+
+.intitles {
+  font-size: 18px;
+  color: #b3b3b3;
+}
+
+.iboxs {
+  border-radius: 20px;
+  height: 25px;
+  width: 140px;
+  background-color: #e6dfdf;
+  color: #f5f5f5;
+  border: 2px solid #444;
+}
+
+.songlistst {
+  background-color: #585357;
+  padding: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  margin-left: 90px;
+  width: 500px;
+}
+
+#linkt {
+  margin-left: 1px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#songt {
+  margin-left: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#artistt {
+  margin-left: 1px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#subtitle {
+  margin-left: 630px;
+  margin-top: -30px;
+  color: #b3b3b3;
+}
+
+.delete-Btn {
+  background-color: #9b5de5;
+  color: white;
+  border: none;
+}
+
+.delete-Btn:hover {
+  background-color: #503175;
+}
+
+#ltext {
+  color: #121212;
+  text-align: center;
+}
+#aname {
+  color: #121212;
+  text-align: center;
+}
+#sname {
+  color: #121212;
+  text-align: center;
+}
+
+#favartdiv {
+  margin-left: 1130px;
+  margin-top: -604.5px;
+  border: 2px solid #2a2a2a;
+  width: 430px;
+  height: 600px;
+  max-height: 600px;
+  border-radius: 15px;
+  background-color: rgb(228, 187, 238);
+  overflow: auto;
+}
+
+#innerh3fa {
+  margin-left: 30px;
+
+  font-size: 30px;
+
+  font-family: cursive;
+  margin-top: 20px;
+  height: 50px;
+  width: 255px;
+  padding-left: 10px;
+
+  border-radius: 30px;
+  background-color: #807f7f;
+  color: #f5f5f5;
+  border: 2px solid #9b5de5;
+}
+
+#favartbtn {
+  width: 90px;
+  height: 90px;
+  margin-left: 260px;
+  margin-top: -100px;
+  border-radius: 20px;
+}
+
+#favartbtn:hover {
+  background-color: #d090d8;
+  transition: border-radius 0.7s;
+  border-radius: 100px;
+}
+
+.intitlesF {
+  font-size: 18px;
+  color: #2c2929;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#artisttf {
+  margin-left: 8px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#anamef {
+  text-align: center;
+  background-color: white;
+  color: #121212;
+}
+
+#ltextf {
+  width: 115px;
+  background-color: white;
+  text-align: center;
+  color: #121212;
+}
+
+.songliststf {
+  background-color: #de81eb;
+  padding: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  margin-left: 100px;
+  width: 250px;
+}
+
+#linktf {
+  margin-left: 10px;
+}
+
+#favalbdiv {
+  margin-left: 20px;
+  margin-top: -604.5px;
+  border: 2px solid #2a2a2a;
+  width: 430px;
+  height: 600px;
+  max-height: 600px;
+  border-radius: 15px;
+  background-color: rgb(228, 187, 238);
+  overflow: auto;
+}
+
+#favalbbtn {
+  width: 90px;
+  height: 90px;
+  margin-left: 260px;
+  margin-top: -60px;
+  border-radius: 20px;
+}
+
+#favalbbtn:hover {
+  background-color: #d090d8;
+  transition: border-radius 0.7s;
+  border-radius: 100px;
+}
+
+#innerh3fal {
+  margin-left: 30px;
+
+  font-size: 30px;
+
+  font-family: cursive;
+  margin-top: 20px;
+  height: 50px;
+  width: 255px;
+  padding-left: 10px;
+
+  border-radius: 30px;
+  background-color: #807f7f;
+  color: #f5f5f5;
+  border: 2px solid #9b5de5;
+}
+
+#albumf {
+  margin-left: 8px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#alname {
+  background-color: white;
+  text-align: center;
+  color: black;
+  width: 130px;
+}
+
+#ltextaf {
+  background-color: white;
+  text-align: center;
+  color: black;
+}
+
+.alblists {
+  background-color: #de81eb;
+  padding: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  margin-left: 100px;
+  width: 250px;
+}

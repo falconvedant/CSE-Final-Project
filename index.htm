@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Melody Mixer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="icon" href="img/webico.jpeg">
+  </head>
+  <body id="body">
+    <h1 id="mainhead">Meldoy Mixer</h1>
+    <img
+      src="img/Melody_mixer_logo-removebg-preview.png"
+      alt="logo"
+      id="logoimg"
+    />
+
+    <!-- SUBTITLE -->
+    <h4 id="subtitle">The place for all your melodies</h4>
+
+
+    <!-- ADD Song Feature -->
+    <!-- ADD Song Feature -->
+    <!-- ADD Song Feature -->
+    <!-- ADD Song Feature -->
+    <div id="addsongdiv">
+      <h3 id="innerh3as">
+        Add Songs<img src="img/add.png" alt="add" id="addbtnimg" />
+      </h3>
+      <hr class="lines" />
+      <!-- ALL INPUTS -->
+      <span id="songt"
+        ><span class="intitles">Song: </span
+        ><input
+          type="text"
+          id="sname"
+          class="iboxs"
+          placeholder="ex. Shabang etc"
+      /></span>
+      <span id="artistt"
+        ><span class="intitles">Artist: </span
+        ><input
+          type="text"
+          id="aname"
+          class="iboxs"
+          placeholder="ex. Drake etc"
+      /></span>
+      <span id="linkt"
+        ><span class="intitles">Link: </span
+          ><input type="text" id="ltext" class="iboxs" placeholder="optional" />
+          </span>
+          <!-- DIV THAT CONTAINS THE ADDED DIV WHICH HAVE THE SONG NAME ETC. -->
+          <div id="songList"></div>
+      </div>
+
+
+      <!-- FAVOURITE ARTIST FEATURE -->
+      <!-- FAVOURITE ARTIST FEATURE -->
+      <!-- FAVOURITE ARTIST FEATURE -->
+    <div id="favartdiv">
+      <h3 id="innerh3fa">Favourite Artists <img src="img/add.png" alt="add" id="favartbtn" /></h3>
+      
+      <hr class="lines">
+      <!-- INPUTS -->
+      <span id="artisttf"
+        ><span class="intitlesF">Artist: </span
+        ><input
+          type="text"
+          id="anamef"
+          class="iboxs"
+          placeholder="ex. Ed Sheeran etc"
+      /></span>
+
+      <span id="linktf"
+      ><span class="intitlesF">Link: </span
+      ><input type="text" id="ltextf" class="iboxs" placeholder="optional" />
+        <!-- DIV CONTAINING THE ADDED COMPONENTS -->
+      <div id="favList"></div>
+    </div>
+
+    <!-- FAVOURITE ALBUM FEATURE -->
+    <!-- FAVOURITE ALBUM FEATURE -->
+    <!-- FAVOURITE ALBUM FEATURE -->
+    <div id="favalbdiv">
+      <h3 id="innerh3fal">Favourite Albums <img src="img/add.png" alt="add" id="favalbbtn" /></h3>
+      <hr class="lines">
+      <!---INPUTS-->
+      <!---INPUTS-->
+      <!---INPUTS-->
+      <span class="intitlesF">Album: <input type="text" id = "alname" class="iboxs" placeholder="Ex. Divide"></span>
+
+      <span class="intitlesF">Link: <input type="text" id = "ltextaf" class="iboxs" placeholder="optional"></span>
+      
+      <div id="favalblist"></div>
+    </div>
+  </body>
+</html>
